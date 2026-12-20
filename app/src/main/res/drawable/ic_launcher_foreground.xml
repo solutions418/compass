@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A compass star with a red north point. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ticks ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF55616C"
+        android:strokeWidth="1.5"
+        android:pathData="M54,54 m-25,0 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0" />
+    <!-- short points NE SE SW NW -->
+    <path android:fillColor="#FF8A97A3" android:pathData="M54,54 L66,42 L54,50 Z M54,54 L66,66 L58,54 Z M54,54 L42,66 L54,58 Z M54,54 L42,42 L50,54 Z" />
+    <path android:fillColor="#FF55616C" android:pathData="M54,54 L66,42 L58,54 Z M54,54 L66,66 L54,58 Z M54,54 L42,66 L50,54 Z M54,54 L42,42 L54,50 Z" />
+    <!-- east, south, west -->
+    <path android:fillColor="#FFE3E8EC" android:pathData="M54,54 L78,54 L57.5,50.5 Z M54,54 L54,78 L57.5,57.5 Z M54,54 L30,54 L50.5,57.5 Z" />
+    <path android:fillColor="#FF8A97A3" android:pathData="M54,54 L78,54 L57.5,57.5 Z M54,54 L54,78 L50.5,57.5 Z M54,54 L30,54 L50.5,50.5 Z" />
+    <!-- north, red -->
+    <path android:fillColor="#FFFF5A4E" android:pathData="M54,54 L54,30 L50.5,50.5 Z" />
+    <path android:fillColor="#FFB83A30" android:pathData="M54,54 L54,30 L57.5,50.5 Z" />
+    <path android:fillColor="#FFFF9500" android:pathData="M54,54 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+</vector>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compass</string>
+    <string name="about">About</string>
+    <string name="close">Close</string>
+    <string name="done">Done</string>
+    <string name="allow">Allow</string>
+    <string name="open_settings">Settings</string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>A compass rose that turns with your phone, and the direction it\'s facing in degrees. True north uses your location for the magnetic declination; it works offline.<br><br><a href="https://github.com/solutions418">github.com/solutions418</a><br><br>Free software under the GNU GPL v3. No ads, no tracking, no network access.]]></string>
+
+    <string name="no_reading">—°</string>
+    <string name="no_sensor">This phone has no compass sensor, so it can\'t show a heading.</string>
+    <string name="heading_description">Facing %1$d degrees, %2$s, %3$s</string>
+
+    <string name="true_north">True north</string>
+    <string name="magnetic_north">Magnetic north</string>
+    <string name="mode_true">True north</string>
+    <string name="mode_magnetic">Magnetic</string>
+    <string name="east">E</string>
+    <string name="west">W</string>
+    <string name="ref_true">True north · declination %1$s</string>
+    <string name="ref_magnetic">Magnetic north</string>
+    <string name="ref_magnetic_decl">Magnetic north · true north is %1$s off here</string>
+    <string name="ref_magnetic_fallback">Magnetic north (true north needs your location)</string>
+    <string name="msg_no_permission">Location isn\'t allowed, so this shows magnetic north. Allow approximate location for true north; it\'s used only to work out the declination, and works offline.</string>
+    <string name="msg_location_off">Location is turned off, so this shows magnetic north until the phone knows where it is.</string>
+    <string name="msg_waiting">Showing magnetic north until the phone finds where you are.</string>
+
+    <string name="calibrate_low">Compass accuracy is low. Tap to calibrate.</string>
+    <string name="calibrate_unreliable">Compass is unreliable. Tap to calibrate.</string>
+    <string name="figure8_symbol" translatable="false">∞</string>
+    <string name="calibrate_title">Calibrate the compass</string>
+    <string name="calibrate_help">Hold the phone and slowly wave it in a figure-8 a few times, turning it as you go. Keep away from metal, magnets, speakers and cars.</string>
+    <string name="calibrate_status">Compass accuracy: %1$s</string>
+    <string name="accuracy_high">high</string>
+    <string name="accuracy_medium">medium</string>
+    <string name="accuracy_low">low</string>
+    <string name="accuracy_unreliable">unreliable</string>
+    <string name="accuracy_unknown">not reported yet</string>
+</resources>
